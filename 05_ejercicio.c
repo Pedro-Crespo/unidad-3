@@ -7,14 +7,19 @@ int main(int argc, char const *argv[])
 
     printf("ingrese la edad (1 - 120): ");
     scanf("%d", &edad);
+
+    fflush(stdin); //LIMPIAR BUFFER/ENTER 
+
     printf("ingrese su genero (F - M): ");
-    scanf(" %c", &genero);
+    scanf("%c", &genero);
 
     if ((genero == 'M' && edad >= 65 || genero == 'F' && edad >= 60))
 
     {
         printf("estas en edad de jubilarte");
-    } else {
+    }
+    else
+    {
         printf("no estas en edad de jubilarte");
     }
     return 0;
